@@ -27,6 +27,10 @@ English is built into the app and has no pack.
 - `lang/<CODE>/pack.txt`: a plain UTF-8 text file, one `key=value` per line: interface texts (`ui.*`), radio phrases (`clip.*`), written-only notes (`note.*`), number rules (`rule.*`), voices used (`meta.*`). It is data only: the app never runs anything from a pack.
 - `vox/<CODE>/`: the voice clips (MP3 named `.wav`, 24 kHz mono, radio effect), with the spotter's female copies in `vox/<CODE>/F/`.
 
+- `vox/<CODE>/VOICE_CLIPS.md`: the list of every clip of the language, with its file name and text.
+
+**Your own voices.** With the game closed, replace any clip with your own recording under exactly the same name (keep the `.wav` name; WAV or MP3 content both play); the spotter's versions are in `F/`. A pack update puts the original clips back: keep a copy of yours.
+
 The app checks the SHA-256 digest of every pack and refuses any file outside these two folders. A text a pack lacks shows in English; a missing clip leaves the call written on the overlay radio only.
 
 ## Adding or improving a language
