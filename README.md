@@ -17,6 +17,7 @@ The app itself ships in **English**. Each pack adds one language: the interface 
 | Français | FR | fr-FR-HenriNeural (engineer), fr-FR-DeniseNeural (spotter) | see [Releases](https://github.com/VincentChevalier44/SpotterEngineer-Languages/releases) |
 | Italiano | IT | it-IT-DiegoNeural (engineer), it-IT-IsabellaNeural (spotter) | see [Releases](https://github.com/VincentChevalier44/SpotterEngineer-Languages/releases) |
 | Español | ES | es-ES-AlvaroNeural (engineer), es-ES-ElviraNeural (spotter) | see [Releases](https://github.com/VincentChevalier44/SpotterEngineer-Languages/releases) |
+| Deutsch | DE | de-DE-ConradNeural (engineer), de-DE-KatjaNeural (spotter) | see [Releases](https://github.com/VincentChevalier44/SpotterEngineer-Languages/releases) |
 
 English is built into the app and has no pack.
 
