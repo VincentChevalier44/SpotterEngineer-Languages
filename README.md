@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.jpg" width="100%" alt="SpotterEngineer language packs: radio voices and interface texts in French, Italian and Spanish, English built in. Install from the app settings window, no restart required."></p>
+
 # SpotterEngineer — Language packs
 
 Language packs for [SpotterEngineer](https://github.com/VincentChevalier44/SpotterEngineer), the voice spotter and race engineer for Assetto Corsa (requires [AdvancedIA](https://github.com/VincentChevalier44/AdvancedIA)).
