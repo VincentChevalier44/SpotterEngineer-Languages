@@ -48,3 +48,5 @@ The voice clips are not kept in this repository's files: they are in each releas
 ## Support
 
 SpotterEngineer and its packs are free. If you enjoy them and want to support their development: https://www.patreon.com/cw/WHKRacing — thank you!
+
+<p align="center"><a href="https://www.patreon.com/cw/WHKRacing" target="_blank"><img src="docs/patreon.png" alt="Support WHK Racing on Patreon" width="50%"></a></p>
