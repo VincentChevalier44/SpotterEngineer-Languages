@@ -6,6 +6,10 @@ Language packs for [SpotterEngineer](https://github.com/VincentChevalier44/Spott
 
 The app itself ships in **English**. Each pack adds one language: the interface texts and the radio voices (engineer and spotter). Packs need SpotterEngineer **Beta 2.3.0** or later.
 
+❤️ **Support my work:** SpotterEngineer and its packs are free. If you enjoy them and want to support their development, you can support me on Patreon: [WHK Racing](https://www.patreon.com/cw/WHKRacing). Thank you!
+
+<p align="center"><a href="https://www.patreon.com/cw/WHKRacing" target="_blank"><img src="docs/patreon.png" alt="Support SpotterEngineer on Patreon" width="100%"></a></p>
+
 ## Available languages
 
 | Language | Code | Voices (edge-tts) | Latest pack |
@@ -44,9 +48,3 @@ Corrections from native speakers are welcome (open an issue or a pull request). 
 3. Each pack is published as its own release, tag `<code>-<version>` (for example `it-1.0.0`), with `SpotterEngineer-<CODE>-<version>.zip` and `SpotterEngineer-<CODE>-<version>.sha256`.
 
 The voice clips are not kept in this repository's files: they are in each release's zip.
-
-## Support
-
-SpotterEngineer and its packs are free. If you enjoy them and want to support their development: https://www.patreon.com/cw/WHKRacing — thank you!
-
-<p align="center"><a href="https://www.patreon.com/cw/WHKRacing" target="_blank"><img src="docs/patreon.png" alt="Support SpotterEngineer on Patreon" width="100%"></a></p>
