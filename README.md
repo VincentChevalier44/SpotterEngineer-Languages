@@ -8,7 +8,7 @@ The app itself ships in **English**. Each pack adds one language: the interface 
 
 ❤️ **Support my work:** SpotterEngineer and its packs are free. If you enjoy them and want to support their development, you can support me on Patreon: [WHK Racing](https://www.patreon.com/cw/WHKRacing). Thank you!
 
-<p align="center"><a href="https://www.patreon.com/cw/WHKRacing" target="_blank"><img src="docs/patreon.png" alt="Support SpotterEngineer on Patreon" width="100%"></a></p>
+<p align="center"><a href="https://www.patreon.com/cw/WHKRacing" target="_blank"><img src="docs/patreon.gif" alt="Support SpotterEngineer on Patreon" width="70%"></a></p>
 
 ## Available languages
 
