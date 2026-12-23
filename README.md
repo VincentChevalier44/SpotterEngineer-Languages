@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/banner.jpg" width="100%" alt="SpotterEngineer language packs: radio voices and interface texts in French, Italian and Spanish, English built in. Install from the app settings window, no restart required."></p>
+<p align="center"><img src="docs/banner.jpg" width="100%" alt="SpotterEngineer language packs: radio voices and interface texts in French, Italian, Spanish and German, English built in. Install from the app settings window, no restart required."></p>
 
 # SpotterEngineer — Language packs
 
@@ -12,14 +12,16 @@ The app itself ships in **English**. Each pack adds one language: the interface 
 
 ## Available languages
 
-| Language | Code | Voices (edge-tts) | Latest pack |
+| Language | Code | Voices | Latest pack |
 |---|---|---|---|
-| Français | FR | fr-FR-HenriNeural (engineer), fr-FR-DeniseNeural (spotter) | see [Releases](https://github.com/VincentChevalier44/SpotterEngineer-Languages/releases) |
-| Italiano | IT | it-IT-DiegoNeural (engineer), it-IT-IsabellaNeural (spotter) | see [Releases](https://github.com/VincentChevalier44/SpotterEngineer-Languages/releases) |
-| Español | ES | es-ES-AlvaroNeural (engineer), es-ES-ElviraNeural (spotter) | see [Releases](https://github.com/VincentChevalier44/SpotterEngineer-Languages/releases) |
-| Deutsch | DE | de-DE-ConradNeural (engineer), de-DE-KatjaNeural (spotter) | see [Releases](https://github.com/VincentChevalier44/SpotterEngineer-Languages/releases) |
+| Français | FR | Original voices, engineer and spotter (Qwen3-TTS) | see [Releases](https://github.com/VincentChevalier44/SpotterEngineer-Languages/releases) |
+| Italiano | IT | Original voices, engineer and spotter (Qwen3-TTS) | see [Releases](https://github.com/VincentChevalier44/SpotterEngineer-Languages/releases) |
+| Español | ES | Original voices, engineer and spotter (Qwen3-TTS) | see [Releases](https://github.com/VincentChevalier44/SpotterEngineer-Languages/releases) |
+| Deutsch | DE | Original voices, engineer and spotter (Qwen3-TTS) | see [Releases](https://github.com/VincentChevalier44/SpotterEngineer-Languages/releases) |
 
 English is built into the app and has no pack.
+
+Since the 1.1.0 packs (December 2026), every voice is an original voice made offline with Qwen3-TTS (Apache 2.0): voices designed from a description, no real person cloned, each call with its own tone (calm, urgent, motivating, disappointed).
 
 ## Installing a pack
 

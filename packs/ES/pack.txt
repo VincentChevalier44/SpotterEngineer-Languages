@@ -2,10 +2,11 @@
 # \n in a value is a line break. Keep every %s / %d / %.1f placeholder, in the same order.
 meta.code=ES
 meta.name=Español
-meta.version=1.0.1
+meta.version=1.1.0
 meta.catalog=1
 meta.voice=es-ES-AlvaroNeural
 meta.femaleVoice=es-ES-ElviraNeural
+# Voices: the clips in vox/ are original voices made offline with Qwen3-TTS (Apache 2.0, designed voices, no real person cloned). meta.voice and meta.femaleVoice name the edge-tts voices that tools/generer_voix.py uses to draft a missing clip.
 # Number rules
 # decimal: decimal separator written on the radio overlay (, or .)
 # singular: one = singular only for 1 (English); lt2 = singular below 2 (French: 1,5 seconde)
@@ -309,6 +310,8 @@ ui.keys.windMin.1=Viento mínimo (km/h)
 ui.keys.windMin.2=
 ui.keys.windowScale.1=Tamaño del texto de la ventana
 ui.keys.windowScale.2=0,85× por defecto, de 0,50× a 1,50×; una ventana más estrecha lo reduce todo
+ui.keys.raceVoice.1=Voces de carrera expresivas
+ui.keys.raceVoice.2=Disponibles en algunos avisos. Los demás usan las voces habituales.
 ui.link.absent=Falta AdvancedIA
 ui.link.closed=AdvancedIA detenido
 ui.link.connected=Conectado a AdvancedIA
@@ -474,6 +477,7 @@ ui.ov.wear=DESGASTE
 ui.ov.wearAt=parada al %s %%
 ui.ov.wearFmt=%s %% · %s %%/vuelta
 ui.ov.window=VENTANA
+ui.ov.preview=Vista previa
 ui.ovui.auto=AUTO
 ui.ovui.clearDesk=Vaciar este escritorio
 ui.ovui.closeEditor=Cerrar la edición en juego
@@ -711,7 +715,7 @@ note.neutralised=(neutralización)
 note.perLap=/vuelta
 note.sidesFlipped=Izquierda / derecha invertidas automáticamente (posición en pista de CSP).
 note.undercutMargin=(delante por %s s tras las paradas)
-# Radio phrases, written on the overlay AND read by the voice (edge-tts). [S] = spotter only (female voice), [E+S] = said by both.
+# Radio phrases, written on the overlay AND read by the voice. [S] = spotter only (female voice), [E+S] = said by both.
 # green [S] tone=neutral
 clip.green=Bandera verde, pista despejada, a fondo.
 # yellow [S] tone=neutral
